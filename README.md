@@ -1,10 +1,12 @@
 JACKED AI 🏋️‍♂️🤖
 -A Personal AI Gym Buddy to Keep You on Track
 
-
-👥 Team
 Project Name: JACKED AI
-Team Name: CODE CRAFTERS
+
+Pre-Requisites:
+-You need ollama latest version installed in your system.
+-node js
+-you need llama3.2 version locally installed and running in your system.
 
 
 📌 Project Description
@@ -16,9 +18,6 @@ It helps users:
 -Stay motivated with accountability check-ins
 
 ⚡ Built on Next.js frontend + Ollama backend with LLaMA 3 model, JACKED AI is lightweight and simple but effective.
-
-🎯 Track
--Track: Health & Fitness (AI for Well-being)
 
 🚀 Features
 💬 Conversational chatbot for fitness guidance
@@ -66,8 +65,8 @@ Ollama installed locally with LLaMA 3 model
 Installation
 
 Clone the repository:
-git clone https://github.com/your-username/jacked-ai.git
-cd jacked-ai/nextjs-app
+git clone https://github.com/Aryan0312/00_JACKED_AI_.git
+cd 00_JACKED_AI_/nextjs-app
 
 
 Install dependencies:
